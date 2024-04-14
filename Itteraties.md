@@ -35,4 +35,33 @@ Ik heb geprobeerd na te denken over de core functionalitiy van deze carousel. Ui
 
 _screenshot van geprinte html_
 
-<img width="491" alt="Schermafbeelding 2024-04-14 om 16 53 51" src="https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/724e1173-8093-40e3-bef6-bbd854228035">
+<img width="280" alt="Schermafbeelding 2024-04-14 om 16 53 51" src="https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/724e1173-8093-40e3-bef6-bbd854228035">
+
+### Eerste toevoeging aan de core code
+
+Binnen de carousel moeten er images te zien zijn van de betreffende boeken, ik denk dat het handig is dat deze standaard op display none staat (binnen html) en dan zodra CSS werkt, dat ze pas een display krijgen. Dit omdat de images zonder styling drastisch van grote veranderen, dit is niet werkbaar voor de gebruiker.
+
+
+_Nieuwe html_
+
+``` html
+<section>
+    <h2>Boeken</h2>
+    <ul>
+        <% data.forEach(book => { %>
+            <% if(book.item_type == "book") { %>
+                <li >
+                    <div>
+                        <img style="display: none;" src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="">
+                    </div>
+                    <div>
+                        <a href= "/detail/<%= book.id %>"> <%= book.title %></a>
+                    </div>
+                </li>  
+                <% } %>
+                <% }) %> 
+            </ul>
+</section>
+
+
+```
