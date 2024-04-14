@@ -64,6 +64,8 @@ _Nieuwe html_
             </ul>
 </section>
 
+```
+
 ### Toevoegen van css classes aan html
 
 Nadat de core functie werkt, is het tijd om aan de slag te gaan met de basis van de styling, hier is de eerste stap om logische namen te bedenken voor de elementen.
