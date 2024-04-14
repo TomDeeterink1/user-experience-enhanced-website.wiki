@@ -1,5 +1,7 @@
 ## Gewerkte dag 1: 
 
+14/04/24
+
 _Analyseren van opdracht en het opzetten van files, eerste basic code schrijven_
 
 1. Analyse fase
