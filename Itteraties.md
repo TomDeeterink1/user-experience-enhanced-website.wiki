@@ -1,9 +1,10 @@
 ## Gewerkte dag 1: 
 
-_Analyseren van opdracht en het opzetten van files_
+_Analyseren van opdracht en het opzetten van files, eerste basic code schrijven_
 
 1. Analyse fase
 2. Bouw fase
+3. Test fase
 
 Op deze eerste dag heb ik voornamelijk onderzoek gedaan naar de nieuwe opdracht die we gaan maken voor OBA. Uiteraard borduur ik verder op mijn eerder gemaakte werk, maar hier hangt wel een staartje aan.
 
@@ -63,5 +64,29 @@ _Nieuwe html_
             </ul>
 </section>
 
+### Toevoegen van css classes aan html
+
+Nadat de core functie werkt, is het tijd om aan de slag te gaan met de basis van de styling, hier is de eerste stap om logische namen te bedenken voor de elementen.
+
+```html
+<section class="carousel-component">
+    <h2>Boeken</h2>
+    <ul>
+        <% data.forEach(book => { %>
+            <% if(book.item_type == "book") { %>
+                <li class="card">
+                    <div class="card-upper">
+                        <img style="display: none;" src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="">
+                    </div>
+                    <div class="card-lower">
+                        <a href= "/detail/<%= book.id %>"> <%= book.title %></a>
+                    </div>
+                </li>  
+                <% } %>
+                <% }) %> 
+            </ul>
+</section>
 
 ```
+
+
