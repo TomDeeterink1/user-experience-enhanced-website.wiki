@@ -92,5 +92,36 @@ Nadat de core functie werkt, is het tijd om aan de slag te gaan met de basis van
 </section>
 
 ```
+### Toevoegen van css voor bruikbaarheid
 
+Nu dat de classes staan ben ik begonnen aan het styling gedeelte, pas wanneer css werkt komen de images tevoorschijn. Hierna heb ik een display flex toegevoegd voor het uiterlijk van een carousel. En een overflow scroll voor de juiste werking van de carousel.
+
+Dit is dus echt styling op basis van benodigdheden, en niet wat pleasing is voor de gebruiker. Dit wil ik in de volgende stap helemaal rechtzetten.
+
+```css
+.carousel-component{
+    & ul{
+        display: flex;
+        flex: column;
+        gap: 16px;
+        overflow: scroll;
+        scroll-behavior: smooth;
+        & .card{
+
+            & .card-upper{
+    
+                & img{
+                    display: block !important;
+                    width: 200px;
+                }
+    
+            }
+            & .card-lower{
+    
+            }
+        }
+    }
+}
+
+```
 
