@@ -134,5 +134,9 @@ _Afbouwen van de carousel component, sprint planning bespreken_
 1. Analyseren
 2. Bouw fase
 
+### De- Briefing schrijven
 
+[Link naar De-briefing](https://github.com/TomDeeterink1/user-experience-enhanced-website/wiki/De%E2%80%90briefing)
 
+### User story schrijven
+[Link naar user story](https://github.com/TomDeeterink1/user-experience-enhanced-website/wiki/User-story)
