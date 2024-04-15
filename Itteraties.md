@@ -144,3 +144,5 @@ _Sprint planning bespreken , ontwerpen van overview pagina/ favorieten button, a
 [Link naar user story](https://github.com/TomDeeterink1/user-experience-enhanced-website/wiki/User-story)
 
 ### Ontwerp van favorieten button
+
+### Ontwerp van overview pagina
