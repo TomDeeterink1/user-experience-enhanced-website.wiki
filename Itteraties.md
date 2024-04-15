@@ -125,7 +125,7 @@ Dit is dus echt styling op basis van benodigdheden, en niet wat pleasing is voor
 
 ```
 
-## Gewerkte dag 1: 
+## Gewerkte dag 2: 
 
 15/04/24
 
