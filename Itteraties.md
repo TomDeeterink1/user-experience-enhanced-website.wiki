@@ -169,3 +169,5 @@ Ook heb ik een paar conventies die ik aanhou:
 * Ik gebruik niet altijd variablen in kleur en spacings, dit omdat niet overal variablen ondersteund worden.
 * Ik gebruik engelse classnames
 * Ik gebruik css nesting, ik weet de nadelen hier van. Maar door progressive enhancement is er altijd nog een werkende basis functie.
+
+[Link naar code carousel](https://github.com/TomDeeterink1/user-experience-enhanced-website/blob/main/public/styles/carousel.css)
