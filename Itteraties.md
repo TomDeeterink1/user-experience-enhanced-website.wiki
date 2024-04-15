@@ -129,7 +129,7 @@ Dit is dus echt styling op basis van benodigdheden, en niet wat pleasing is voor
 
 15/04/24
 
-_Afbouwen van de carousel component, sprint planning bespreken , ontwerpen van overview pagina/ favorieten button_
+_ Sprint planning bespreken , ontwerpen van overview pagina/ favorieten button, afbouwen van de carousel component_
 
 1. Analyseren
 2. Ontwerpen
