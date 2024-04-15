@@ -125,3 +125,14 @@ Dit is dus echt styling op basis van benodigdheden, en niet wat pleasing is voor
 
 ```
 
+## Gewerkte dag 1: 
+
+15/04/24
+
+_Afbouwen van de carousel component, sprint planning bespreken_
+
+1. Analyseren
+2. Bouw fase
+
+
+
