@@ -154,3 +154,18 @@ _buttons en states_
 
 
 ### Ontwerp van overview pagina
+<img width="490" alt="Schermafbeelding 2024-04-15 om 15 50 28" src="https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/5a3299d9-f914-4c36-a188-676680d3eaa2">
+
+Hoewel dit design niet compleet is (de helft is nog mock up, maar dit moet in een latere versie meer tot zijn recht komen
+
+[Link naar design file](https://www.figma.com/file/w0NcRtMuuRksebFBGmnJp0/desings-sprint-10-OBA?type=design&node-id=0%3A1&mode=design&t=EmGR524W6EPC2Mqw-1)
+
+
+### Volledige css code carousel
+
+Ik heb vandaag ook de carousel zo veel mogelijk af gemaakt, ik heb uitbundige css geschreven en een javascript functie toegevoegd.
+Ook heb ik een paar conventies die ik aanhou:
+
+* Ik gebruik niet altijd variablen in kleur en spacings, dit omdat niet overal variablen ondersteund worden.
+* Ik gebruik engelse classnames
+* Ik gebruik css nesting, ik weet de nadelen hier van. Maar door progressive enhancement is er altijd nog een werkende basis functie.
