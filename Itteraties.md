@@ -129,10 +129,11 @@ Dit is dus echt styling op basis van benodigdheden, en niet wat pleasing is voor
 
 15/04/24
 
-_Afbouwen van de carousel component, sprint planning bespreken_
+_Afbouwen van de carousel component, sprint planning bespreken , ontwerpen van overview pagina/ favorieten button_
 
 1. Analyseren
-2. Bouw fase
+2. Ontwerpen
+3. Bouw fase
 
 ### De- Briefing schrijven
 
@@ -140,3 +141,5 @@ _Afbouwen van de carousel component, sprint planning bespreken_
 
 ### User story schrijven
 [Link naar user story](https://github.com/TomDeeterink1/user-experience-enhanced-website/wiki/User-story)
+
+### Ontwerp van favorieten button
