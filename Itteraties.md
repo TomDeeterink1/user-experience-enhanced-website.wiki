@@ -171,3 +171,46 @@ Ook heb ik een paar conventies die ik aanhou:
 * Ik gebruik css nesting, ik weet de nadelen hier van. Maar door progressive enhancement is er altijd nog een werkende basis functie.
 
 [Link naar code carousel](https://github.com/TomDeeterink1/user-experience-enhanced-website/blob/main/public/styles/carousel.css)
+
+
+## Gewerkte dag 3: 
+
+17/04/24
+
+_Bouwen van de detail page, met client js post functie_
+
+2. Bouw fase
+
+Vandaag ben ik vooral aan de slag gegaan met de detail page, deze is nogsteeds hetzelfde als in de vorige sprint. Al heb ik er wel kleine aanpassingen aan gedaan. Hier moet de meeste content ook gewoon goed ingeladen worden zodra js/css niet meer werkt.
+
+Het grootste en meest belangrijke onderdeel dat ik vandaag gemaakt heb is de client js post functie, zo kan een gebruiker altijd nog posten zonder de server. Ook veranderd deze functie wat belangrijke dingen in de button, zodat de gebruiker feedback krijgt.
+
+_hieronder volgt mijn code snippet (deze is nog niet compleet)_
+
+```js
+<script>
+
+    const form = document.getElementById("myForm");
+    const submitButton = document.getElementById("submitButton");
+    form.addEventListener("submit", async function(event) {
+        event.preventDefault();
+        submitButton.textContent = "Toegevoegd aan lijst ⇲"
+        submitButton.style.backgroundColor= "#fff"
+        submitButton.style.color= "#FF0000"
+
+        const formData = new FormData(form);
+        const itemId = formData.get("carousel");
+
+       
+            // Send POST request to server
+            const response = await fetch(`/details/${itemId}`, {
+                method: 'POST',
+                body: formData
+                
+            });
+
+    });
+
+</script>
+
+```
