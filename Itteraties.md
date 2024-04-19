@@ -214,3 +214,14 @@ _hieronder volgt mijn code snippet (deze is nog niet compleet)_
 </script>
 
 ```
+
+### clients side schets/breakdown
+
+
+### Sitemap
+<img width="400" alt="sitemap" src="https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/838bd64d-b3f4-444f-8ed2-e4662c28af5c">
+
+
+### Links naar design fase sprint 9
+
+[Uml sitemaps](https://github.com/TomDeeterink1/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen)
