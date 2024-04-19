@@ -216,7 +216,8 @@ _hieronder volgt mijn code snippet (deze is nog niet compleet)_
 ```
 
 ### clients side schets/breakdown
-![breakwdown](https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/343cc23f-7f13-4c5d-9eea-cad8a1f0811d)
+
+<img width="400" alt="breakdown" src="https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/343cc23f-7f13-4c5d-9eea-cad8a1f0811d">
 
 
 ### Sitemap
