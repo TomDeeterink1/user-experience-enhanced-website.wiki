@@ -227,3 +227,30 @@ _hieronder volgt mijn code snippet (deze is nog niet compleet)_
 ### Links naar design fase sprint 9
 
 [Uml sitemaps](https://github.com/TomDeeterink1/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen)
+
+
+## Gewerkte dag 4: 
+
+22/04/24
+
+_Try out van GSAP_
+
+3. Bouw fase
+5. test fase
+
+Vandaag ben ik een deep dive gaan doen in GSAP, en heb hiermee getest en alvast wat animaties gemaakt. Ik vindt het een eenvoudige manier van werken, zeker omdat de animaties natuurlijk al voorgebouwd zijn. Of het ook direct sneller is voor de gebruiker, durf ik niet te zeggen. Wat gebeurd er met de animaties wanneer JS uitstaat? Dit is iets waar ik me wel dingen bij af vroeg.
+
+Wel was het zeker leuk om even te proberen, en ik zal het dit project ook gaan gebruiken om de library verder te onderzoeken.
+
+_eerste GSAP code_
+```js
+//    carousel animation
+   gsap.from('.card', {duration: 1.06, x: '100vw', ease: "sine.out"});
+
+// detail page animation
+const timeline = gsap.timeline()
+    timeline.from('.detail--text-image' , { duration: 1.06, x: '-110vw'})
+    timeline.from('.fav-carousel' , {duration:0.9 , x:'-50vw' ,ease: "sine.out" })
+
+```
+
