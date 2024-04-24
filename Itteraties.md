@@ -254,3 +254,9 @@ const timeline = gsap.timeline()
 
 ```
 
+24/04/24
+
+_Test met lighthouse : image testing_
+
+5. test fase
+
