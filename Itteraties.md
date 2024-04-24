@@ -261,3 +261,9 @@ _Test met lighthouse : image testing_
 
 5. test fase
 
+Initiële test: 
+
+<img width="250" alt="Schermafbeelding 2024-04-24 om 10 20 35" src="https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/65bcab2d-f47d-406d-a169-7de48726f87a">
+
+<img width="250" alt="Schermafbeelding 2024-04-24 om 10 23 09" src="https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/d21f530f-425c-41b0-8dd2-9b4614697694">
+
