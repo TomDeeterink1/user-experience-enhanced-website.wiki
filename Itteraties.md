@@ -287,7 +287,10 @@ _after_
 </picture>
 
 ```
+
+
 **Test na aanpassing:**
+
 <img width="300" alt="Schermafbeelding 2024-04-24 om 10 41 23" src="https://github.com/TomDeeterink1/user-experience-enhanced-website/assets/144009665/d1ffb291-8b8f-4f9b-840f-ecfec3620fda">
 
 De images worden nu ingeladen als WEBP images, dit scheelt zon 5000kb.
