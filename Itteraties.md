@@ -259,6 +259,8 @@ const timeline = gsap.timeline()
 
 _Test met lighthouse : image testing_
 
+### Lighthouse test
+
 5. test fase
 
 **Initiële test:**
@@ -295,3 +297,38 @@ _after_
 
 De images worden nu ingeladen als WEBP images, dit scheelt zon 5000kb.
 
+### Overview page
+
+_Inbouwen van overview page_
+
+3. bouw fase
+
+Ook heb ik de overview-page in de site gezet, met een interessante server code:
+
+```js
+// Maak een GET route voor de family overview
+app.get('/account-overview/', function (request, response) {
+  fetchJson(`https://fdnd-agency.directus.app/items/oba_profile`)
+        .then((items) => {
+            response.render('account-overview', { items: items.data ,  selectedItem: items.data , favorieten: favorieten});
+        })
+  
+})
+
+// POST route 
+app.post('/account-overview/', function (request, response) {
+  const itemId = request.body.carousel; // De ID van de geselecteerde persoon ophalen vanuit het formulier
+  fetchJson(`https://fdnd-agency.directus.app/items/oba_profile/${itemId}`)
+      .then((item) => {
+          fetchJson(`https://fdnd-agency.directus.app/items/oba_profile`) // Fetch alle items opnieuw
+          .then((items) => {
+              response.render('account-overview', { 
+                  items: items.data,
+                  selectedItem: item.data, // De geselecteerde persoon data doorsturen naar de sjabloon
+                  favorieten: favorieten
+              });
+          })
+      })
+});
+
+```
