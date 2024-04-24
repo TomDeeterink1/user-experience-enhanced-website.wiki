@@ -274,9 +274,15 @@ In de eerste test krijg ik gelijk een score van 100, terwijl er een hoop kb's te
 _before_
 
 ```html
-<img style="display: none;" src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="">
+<img style="display: none;" src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="<%= book.title %>">
 
 ```
 
+_after_
+
+```html
+<img style="display: none;" src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="<%= book.title %>">
+
+```
 
 
