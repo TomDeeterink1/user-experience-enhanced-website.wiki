@@ -253,6 +253,7 @@ const timeline = gsap.timeline()
     timeline.from('.fav-carousel' , {duration:0.9 , x:'-50vw' ,ease: "sine.out" })
 
 ```
+## Gewerkte dag 5: 
 
 24/04/24
 
