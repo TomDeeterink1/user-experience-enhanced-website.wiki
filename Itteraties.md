@@ -281,7 +281,10 @@ _before_
 _after_
 
 ```html
-<img style="display: none;" src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="<%= book.title %>">
+<picture>
+     <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>&format=webp" type="image/webp">
+     <img style="display: none;" src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="<%= book.title %>">
+</picture>
 
 ```
 
