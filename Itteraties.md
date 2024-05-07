@@ -392,3 +392,17 @@ Op deze dag heb ik ervoor gezorgt dat mijn client side post werkt, verder heb ik
 
 
 ```
+
+## Gewerkte dag 7: 
+6/05/24
+
+_Intergreren van website, en testen_
+
+4. Intergratie fase
+5. test fase
+
+### Browser test
+
+### Device test
+
+### Lighthouse test
