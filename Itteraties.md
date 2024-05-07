@@ -336,3 +336,59 @@ app.post('/account-overview/', function (request, response) {
 });
 
 ```
+
+## Gewerkte dag 6: 
+
+29/04/24
+
+_client side scripting_
+
+Op deze dag heb ik ervoor gezorgt dat mijn client side post werkt, verder heb ik nog kleine aanpassingen gedaan aan de website zelf.
+
+```js
+<script>
+    const form = document.getElementById("myForm");
+    const submitButton = document.getElementById("submitButton");
+    const favCarousel = document.getElementById("fav-carousel");
+
+    form.addEventListener("submit", async function(event) {
+        event.preventDefault();
+        submitButton.textContent = "Toegevoegd aan lijst ⇲";
+        submitButton.style.backgroundColor = "#fff";
+        submitButton.style.color = "#FF0000";
+
+        const formData = new FormData(form);
+        const itemId = formData.get("carousel");
+
+        try {
+            
+            const currentdata = window.location.pathname.split('/').pop();
+
+            const response = await fetch(`https://fdnd-agency.directus.app/items/oba_item/` + currentdata )
+
+            const itemData =  await response.json();
+
+           const newItemHTML = `
+                <li id="clientcard" class="card">
+                    <div class="card-upper">
+                        <img src="https://fdnd-agency.directus.app/assets/<%= itemData.afbeelding %>" alt="">
+                    </div>
+                    <div class="card-lower">
+                        <a href="<%= itemData.Id %>"> <%= itemData.title %> </a>
+                    </div>
+                </li>
+            `;
+
+            console.log(newItemHTML)
+
+            favCarousel.innerHTML += newItemHTML
+
+
+        } catch (error) {
+            console.error('There was a problem with the fetch operation:', error);
+        }
+    });
+</script>
+
+
+```
